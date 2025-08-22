@@ -2,7 +2,7 @@
 
 🚀 Live Demo
 
-https://kuldeep464.github.io/law_prep_Edu/
+https://law-prep-edu.vercel.app/
 
 This is a **responsive clone** of the **Law Prep** educational website, created for **educational purposes only**.  
 The project includes various sections such as a responsive navbar, course details, exams, forms, sliders, and FAQs — all designed to work smoothly across mobile, tablet, and desktop devices.
